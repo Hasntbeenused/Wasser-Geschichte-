@@ -23,3 +23,8 @@ audio{display:block;width:100%;min-height:48px}
 .tip {margin-top:1.25rem}
 .tip summary {display:list-item; width:fit-content; min-width:90px; padding:14px 20px; border-radius:12px; background:#205c5c; color:white; cursor:pointer; font-weight:650}
 .tip summary:focus-visible {outline:3px solid #156f81; outline-offset:4px}
+
+.tile img{height:clamp(128px,18vw,200px);object-fit:contain;background:#e6eeea;padding:8px}
+.hero{height:clamp(220px,32vh,340px);padding:10px}
+.reading h1{font-size:clamp(1.9rem,4vw,3rem)}
+.reading h2{font-size:1.3rem;margin:1.25em 0 .4em}

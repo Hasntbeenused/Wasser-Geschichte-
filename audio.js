@@ -7,6 +7,6 @@ document.addEventListener("play", event => {
 }, true);
 
 const tip = document.querySelector(".tip");
-tip.addEventListener("toggle", () => {
+tip?.addEventListener("toggle", () => {
   if (!tip.open) tip.querySelector("audio").pause();
 });
