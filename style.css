@@ -1,0 +1,21 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f5f8f6;color:#153f42;font-family:"Avenir Next",Avenir,system-ui,sans-serif}
+main{width:min(1120px,91%);margin:clamp(24px,5vw,68px) auto}
+header{margin-bottom:clamp(20px,3vw,34px);border-bottom:1px solid #abc8bd;padding-bottom:18px}
+h1,.tile span{font-family:Georgia,serif;font-weight:normal}
+h1{font-size:clamp(2.5rem,5vw,4.2rem);margin:0;letter-spacing:-.045em}
+nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2.4vw,30px)}
+a{color:inherit}
+.tile{display:block;text-decoration:none;background:white;border-radius:14px;overflow:hidden;box-shadow:0 2px 6px #143f4214}
+.tile span{display:block;font-size:clamp(1.35rem,2.4vw,1.9rem);padding:14px 18px 18px}
+img{display:block;width:100%;height:auto}.tile img{aspect-ratio:5/3;object-fit:cover}
+a:focus-visible,audio:focus-visible{outline:4px solid #156f81;outline-offset:4px}
+.tile:hover{box-shadow:0 4px 14px #143f4229}
+article{max-width:780px;margin:auto;background:white;border-radius:18px;overflow:hidden}
+.hero{max-height:45vh;object-fit:contain;background:#e6eeea}
+.reading{padding:clamp(20px,4vw,42px)}
+p{font-size:clamp(1.2rem,2vw,1.55rem);line-height:1.55;margin:.8em 0}
+audio{display:block;width:100%;min-height:48px}
+.back{display:inline-flex;align-items:center;min-height:48px;margin-top:16px;font-weight:600}
+@media(max-width:850px){nav{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:470px){main{width:93%}.tile span{padding:12px;font-size:1.18rem}nav{gap:12px}}
